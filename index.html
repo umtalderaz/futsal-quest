@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FutsalQuest · Estude Futsal jogando</title>
+  <meta name="theme-color" content="#58cc02">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="top-in">
+      <button class="logo" id="logo" aria-label="Voltar ao início">⚽ <span>FutsalQuest</span></button>
+      <div class="chips">
+        <span class="chip" id="lvlChip">🎖️ <b id="lvl">Nv 1</b></span>
+        <span class="chip xp">⭐ <b id="xp">0</b> XP</span>
+      </div>
+    </div>
+    <div class="xpbar" title="Progresso do nível"><i id="xpbar"></i></div>
+  </header>
+
+  <main id="app" aria-live="polite">
+    <noscript>Ative o JavaScript para usar o site de estudos.</noscript>
+  </main>
+
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
